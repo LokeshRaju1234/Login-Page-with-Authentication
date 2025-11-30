@@ -1,0 +1,101 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #eef2f5;
+  font-family: "Sofia Sans", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 400px;
+  height: 600px;
+  background-color: white;
+  padding: 50px 40px;
+}
+
+.login-options div img {
+  height: 30px;
+}
+
+.login-heading h2 {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+.login-heading p {
+  font-size: 13px;
+  color: grey;
+  margin-bottom: 13px;
+}
+
+.form-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+.form-inputs input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid grey;
+  font-size: 12px;
+}
+.login-options-container
+{
+    margin-bottom: 30px;
+}
+.login-options-container p
+{
+    font-size: 13px;
+    color: grey;
+    margin-bottom: 30px;
+}
+
+.login-options{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:20px;
+}
+
+
+.login-options img
+{
+cursor: pointer;
+}
+
+.login-options div{
+    padding: 10px 35px;
+    background-color: #f7f7f7;
+    border-radius: 4px;
+}
+
+.form-container button{
+    width: 100%;
+    background-color: #0366ff;
+    border: none;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.form-inputs input:focus{
+    border-color: blue;
+    outline: blue;
+}
+
+.form-container
+{
+    margin-bottom: 15px;
+}
+
